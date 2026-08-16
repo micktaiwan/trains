@@ -17,11 +17,11 @@ This is a classic Meteor.js application (Meteor 2.x) with no custom npm scripts 
 From the repo root:
 
 - `meteor`  
-  Starts the Meteor dev server (client + server, MongoDB, asset bundling). The game will be served on the default Meteor port (typically `http://localhost:3000`).
+  Starts the Meteor dev server (client + server, MongoDB, asset bundling). Run it as `meteor --port 127.0.0.1:4400`: the default Meteor port, 3000, is claimed by half a dozen projects on this Mac, and 4000 belongs to Panorama.
 
 Useful variations:
 
-- `meteor --port 4000` – run the app on a specific port.
+- `meteor --port 127.0.0.1:4400` – this project's allocated port (see ~/Downloads/ports-mac.md).
 - `meteor mongo` – open a Mongo shell connected to the local Meteor database.
 - `meteor shell` – open a Node REPL in the server context (helpful for inspecting `Games`, `MapObjects`, etc.).
 
